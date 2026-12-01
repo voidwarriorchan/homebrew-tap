@@ -2,28 +2,28 @@
 class Pike < Formula
   desc "Pi coding agent with a set of extensions built in, as one executable"
   homepage "https://github.com/voidwarriorchan/pike"
-  version "0.1.4"
+  version "0.1.5"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/voidwarriorchan/pike/releases/download/v0.1.4/pike-darwin-arm64.tar.gz"
-      sha256 "b35d38d0e401c662ad06cd0fff02eda6d42fc773b69ec473d6436bd4fd577034"
+      url "https://github.com/voidwarriorchan/pike/releases/download/v0.1.5/pike-darwin-arm64.tar.gz"
+      sha256 "ed6f044b1a4f56e7fb4f6cf0277e09c98d4958fca10d1e25e0e421d426b3abd7"
     end
     on_intel do
-      url "https://github.com/voidwarriorchan/pike/releases/download/v0.1.4/pike-darwin-x64.tar.gz"
-      sha256 "1f7502ea8fbde5811f4b4b9c2fd1172ea6bf00894c7976cee31601147a0974c7"
+      url "https://github.com/voidwarriorchan/pike/releases/download/v0.1.5/pike-darwin-x64.tar.gz"
+      sha256 "cb11c9b47ea9ce52a5fa7184b9db72534da3cd1a787db12698bd6ae5a73c45d4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/voidwarriorchan/pike/releases/download/v0.1.4/pike-linux-arm64.tar.gz"
-      sha256 "d52e7a33c789146d84b017e081a157c84a41ecbd70d8990de95db73aa95749f9"
+      url "https://github.com/voidwarriorchan/pike/releases/download/v0.1.5/pike-linux-arm64.tar.gz"
+      sha256 "a23ab9a42aa72fda40a182086a942a0cf5c9f98191ac5b95a190165364d9e690"
     end
     on_intel do
-      url "https://github.com/voidwarriorchan/pike/releases/download/v0.1.4/pike-linux-x64.tar.gz"
-      sha256 "d58123507c860f10ade0c37fa4897d3ff0ce16a905289280486ccd79eb9a9751"
+      url "https://github.com/voidwarriorchan/pike/releases/download/v0.1.5/pike-linux-x64.tar.gz"
+      sha256 "b81aa641a2e58713c237dce99596f43ba675aea9448daed1472caaf488c02b04"
     end
   end
 
